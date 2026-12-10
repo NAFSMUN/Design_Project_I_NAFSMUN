@@ -1,5 +1,5 @@
 [Uploading README.md…]()
-# RFID Attendance Simulator
+# Automated Classroom Attendance System Using RFID Student ID
 
 ## Run the project
 
