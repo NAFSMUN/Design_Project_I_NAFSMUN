@@ -1,0 +1,12 @@
+[
+  {
+    "class_id": "CSE_2203",
+    "title": "Design Project I",
+    "teacher_id": "0001",
+    "class_date": "2026-11-24",
+    "start_time": "10:01",
+    "status": "active",
+    "teacher_punched": true,
+    "teacher_punch_time": "2026-11-23T12:03"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "class_id": "CSE_2203",
+    "class_title": "Design Project I",
+    "student_id": "251014076",
+    "student_name": "Mautasim-A-Elahi Tasin",
+    "rfid_id": "R251014076",
+    "punch_time": "2026-11-24T10:07",
+    "status": "Present",
+    "reason": ""
+  },
+  {
+    "class_id": "CSE_2203",
+    "class_title": "Design Project I",
+    "student_id": "251014007",
+    "student_name": "Nafees Munsarim",
+    "rfid_id": "R251014007",
+    "punch_time": "2026-11-24T10:07",
+    "status": "Present",
+    "reason": ""
+  }
+]

@@ -1,0 +1,1869 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   1. ROOT VARIABLES
+================================= */
+
+:root {
+    --ink: #17233c;
+    --muted: #78839a;
+    --line: #e8ecf4;
+    --bg: #f6f8fc;
+    --purple: #6658e8;
+    --blue: #3e8ce8;
+    --green: #1da779;
+    --orange: #f2a43a;
+}
+
+/* ==============================
+   2. GLOBAL STYLES
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+/* ==============================
+   3. SIDEBAR
+================================= */
+
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 245px;
+    background: #fff;
+    border-right: 1px solid var(--line);
+    padding: 26px 16px;
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 8px 34px;
+}
+
+.brand-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #7163f2, #5144cb);
+    color: #fff;
+    font-weight: 800;
+    font-size: 14px;
+    box-shadow: 0 8px 20px #6658e833;
+}
+
+.brand strong {
+    display: block;
+    font-size: 15px;
+    letter-spacing: -.3px;
+}
+
+.brand small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.sidebar nav {
+    display: grid;
+    gap: 7px;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 14px;
+    color: #778198;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.sidebar nav a span {
+    flex: 1;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+    background: #f0efff;
+    color: var(--purple);
+}
+
+.sidebar-note {
+    margin-top: auto;
+    background: #f7f6ff;
+    border: 1px solid #eeecff;
+    border-radius: 12px;
+    padding: 15px;
+    color: #5c55a7;
+}
+
+.sidebar-note b {
+    font-size: 12px;
+}
+
+.sidebar-note p {
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 8px 0 0;
+    color: #7d78b1;
+}
+
+/* ==============================
+   4. MAIN CONTENT
+================================= */
+
+.main {
+    margin-left: 245px;
+    padding: 30px 36px 16px;
+    max-width: 1700px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 26px;
+}
+
+.eyebrow {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #9aa3b6;
+}
+
+.topbar h1 {
+    font-size: 26px;
+    letter-spacing: -.8px;
+    margin: 6px 0 0;
+}
+
+.status-pill {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 9px 13px;
+    font-size: 11px;
+    color: #627087;
+    font-weight: 600;
+}
+
+.dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #26b887;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* ==============================
+   5. WELCOME CARD
+================================= */
+
+.welcome-card {
+    background: linear-gradient(110deg, #6254df, #5145c4);
+    border-radius: 18px;
+    padding: 32px 38px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    min-height: 240px;
+}
+
+.welcome-card .eyebrow {
+    color: #d0ccff;
+}
+
+.welcome-card h2 {
+    font-size: 29px;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin: 12px 0;
+}
+
+.welcome-card p {
+    max-width: 460px;
+    font-size: 12px;
+    color: #e1deff;
+    line-height: 1.8;
+    margin: 0 0 21px;
+}
+
+/* ==============================
+   6. BUTTONS
+================================= */
+
+.button {
+    border: 0;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 15px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .15s;
+}
+
+.button:hover {
+    transform: translateY(-1px);
+    filter: brightness(.98);
+}
+
+.button-white {
+    background: #fff;
+    color: #5145c4;
+}
+
+.button-primary {
+    background: var(--purple);
+    color: #fff;
+}
+
+.button-outline {
+    background: #fff;
+    border: 1px solid #dfe3ef;
+    color: #5e6680;
+}
+
+.button-danger {
+    background: #fff0f0;
+    color: #c54848;
+}
+
+.button-small {
+    padding: 8px 10px;
+    font-size: 10px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* ==============================
+   7. WELCOME CARD ART
+================================= */
+
+.welcome-art {
+    width: 260px;
+    height: 180px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.rfid-card {
+    position: relative;
+    z-index: 1;
+    width: 190px;
+    height: 116px;
+    border-radius: 13px;
+    background: linear-gradient(140deg, #fff, #e6e8ff);
+    color: #4d48a6;
+    box-shadow: 0 20px 40px #28207855;
+    transform: rotate(-8deg);
+    padding: 16px;
+}
+
+.rfid-card span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.rfid-card b {
+    display: block;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+.rfid-card small {
+    font-size: 9px;
+    color: #8b8ab9;
+}
+
+.card-chip {
+    position: absolute;
+    right: 18px;
+    top: 44px;
+    width: 25px;
+    height: 20px;
+    border: 1px solid #b2b1d8;
+    border-radius: 4px;
+    background: repeating-linear-gradient(
+        90deg,
+        transparent 0 5px,
+        #c4c3e2 5px 6px
+    );
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid #bcb6ff55;
+    border-radius: 50%;
+    width: 220px;
+    height: 220px;
+}
+
+.orbit-two {
+    width: 280px;
+    height: 280px;
+}
+
+/* ==============================
+   8. STATISTICS
+================================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat-card,
+.panel {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.stat-card {
+    padding: 18px;
+    min-width: 0;
+}
+
+.stat-icon,
+.action-icon {
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    width: 35px;
+    height: 35px;
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.purple {
+    background: #f0eeff;
+    color: #6556df;
+}
+
+.blue {
+    background: #eaf4ff;
+    color: #3989e4;
+}
+
+.green {
+    background: #e7f8f1;
+    color: #1a9b71;
+}
+
+.orange {
+    background: #fff3e4;
+    color: #e69a2c;
+}
+
+.stat-card > span {
+    display: block;
+    color: #7d879b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 27px;
+    letter-spacing: -1px;
+    margin: 7px 0;
+}
+
+.stat-card small {
+    font-size: 10px;
+    color: #a0a8b8;
+}
+
+/* ==============================
+   9. CONTENT GRID AND PANELS
+================================= */
+
+.content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.panel {
+    padding: 22px;
+    min-width: 0;
+}
+
+.panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.panel-heading h3,
+.rule-panel h3 {
+    font-size: 15px;
+    margin: 0;
+    letter-spacing: -.3px;
+}
+
+.panel-heading p,
+.rule-panel p {
+    font-size: 11px;
+    color: #939caf;
+    margin: 6px 0 0;
+}
+
+/* ==============================
+   10. QUICK ACTIONS
+================================= */
+
+.quick-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.quick-actions > a {
+    position: relative;
+    display: block;
+    padding: 15px;
+    border: 1px solid #edf0f6;
+    border-radius: 11px;
+    text-decoration: none;
+    color: var(--ink);
+    min-height: 125px;
+}
+
+.quick-actions > a:hover {
+    border-color: #c9c3ff;
+    background: #fcfbff;
+}
+
+.action-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    margin-bottom: 11px;
+}
+
+.quick-actions b {
+    display: block;
+    font-size: 11px;
+}
+
+.quick-actions small {
+    display: block;
+    font-size: 10px;
+    color: #9aa2b2;
+    margin-top: 5px;
+}
+
+.arrow {
+    position: absolute;
+    right: 13px;
+    top: 15px;
+    color: #b0b6c6;
+}
+
+.mini-badge {
+    font-size: 9px;
+    color: #1b9e75;
+    background: #e8f8f2;
+    border-radius: 5px;
+    padding: 5px 7px;
+    font-weight: 800;
+}
+
+/* ==============================
+   11. CLASS INFORMATION
+================================= */
+
+.class-title {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -.5px;
+    margin: 6px 0 18px;
+}
+
+.class-meta {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #f0f2f7;
+    padding: 11px 0;
+    font-size: 11px;
+}
+
+.class-meta span {
+    color: #9099ab;
+}
+
+.class-meta b {
+    font-size: 11px;
+}
+
+.active-class-panel .button {
+    margin-top: 18px;
+}
+
+/* ==============================
+   12. EMPTY STATE
+================================= */
+
+.empty-state {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.empty-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #f0efff;
+    color: var(--purple);
+    display: grid;
+    place-items: center;
+    margin: 0 auto 13px;
+    font-size: 22px;
+}
+
+.empty-state b {
+    font-size: 13px;
+}
+
+.empty-state p {
+    font-size: 11px;
+    color: #929bad;
+    line-height: 1.6;
+    margin: 7px auto 15px;
+    max-width: 250px;
+}
+
+/* ==============================
+   13. ATTENDANCE RULES
+================================= */
+
+.rule-panel {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+.rules {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.rules span {
+    background: #f8f9fc;
+    border: 1px solid #edf0f6;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 10px;
+    color: #a0a8b6;
+}
+
+.rules b {
+    color: #58647a;
+    margin-left: 4px;
+}
+
+/* ==============================
+   14. FORMS
+================================= */
+
+.form-layout {
+    align-items: start;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-grid label,
+.time-form label,
+.punch-form > label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #5b6680;
+}
+
+.form-grid input,
+.form-grid select,
+.time-form input,
+.filter-form select,
+.punch-form input {
+    width: 100%;
+    border: 1px solid #e2e6ef;
+    border-radius: 8px;
+    padding: 12px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    color: #27344c;
+    outline: none;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.time-form input:focus,
+.punch-form input:focus {
+    border-color: #8d84f2;
+    box-shadow: 0 0 0 3px #6658e815;
+}
+
+.span-2 {
+    grid-column: span 2;
+}
+
+/* ==============================
+   15. HINT BOX
+================================= */
+
+.hint-box {
+    background: #f8f8ff;
+    border: 1px solid #efedff;
+    border-radius: 10px;
+    padding: 13px 15px;
+    margin-top: 20px;
+}
+
+.hint-box b {
+    font-size: 11px;
+    color: #5e56b4;
+}
+
+.hint-box p,
+.hint-box li {
+    font-size: 10px;
+    line-height: 1.7;
+    color: #8189a0;
+    margin: 5px 0 0;
+}
+
+.hint-box ul {
+    padding-left: 17px;
+    margin: 7px 0 0;
+}
+
+/* ==============================
+   16. TABLES
+================================= */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+    color: #9aa3b4;
+    font-weight: 800;
+    background: #fafbfe;
+}
+
+td,
+th {
+    padding: 13px 12px;
+    border-bottom: 1px solid #f0f2f7;
+}
+
+td {
+    font-size: 11px;
+    color: #6c778e;
+}
+
+td b {
+    color: #303c54;
+    font-weight: 700;
+}
+
+.person {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 9px;
+    background: #f0eeff;
+    color: #6556df;
+    font-weight: 800;
+}
+
+.avatar-blue {
+    background: #eaf4ff;
+    color: #3989e4;
+}
+
+.code-chip {
+    display: inline-block;
+    background: #f2f4fa;
+    color: #64708a;
+    padding: 5px 7px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.empty-row {
+    text-align: center;
+    padding: 30px !important;
+    color: #a0a8b7;
+}
+
+.table-sub {
+    display: block;
+    color: #a0a8b8;
+    font-size: 9px;
+    margin-top: 5px;
+}
+
+/* ==============================
+   17. STATUS TAGS
+================================= */
+
+.status-tag {
+    display: inline-block;
+    border-radius: 5px;
+    padding: 5px 7px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.status-tag.active,
+.status-tag.present {
+    background: #e7f8f1;
+    color: #1b9c71;
+}
+
+.status-tag.scheduled {
+    background: #fff4df;
+    color: #c58926;
+}
+
+.status-tag.finished {
+    background: #f0f2f7;
+    color: #7f899d;
+}
+
+/* ==============================
+   18. FLASH MESSAGES
+================================= */
+
+.flashes {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.flash {
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.flash.success {
+    background: #eaf9f2;
+    color: #147b5a;
+    border: 1px solid #d2f2e4;
+}
+
+.flash.error {
+    background: #fff0f0;
+    color: #b94343;
+    border: 1px solid #ffdddd;
+}
+
+/* ==============================
+   19. RFID SIMULATOR LAYOUT
+================================= */
+
+.simulator-layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(290px, .8fr);
+    align-items: start;
+}
+
+.scan-badge {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    color: #198b69;
+    background: #e9f9f2;
+    border-radius: 6px;
+    padding: 7px 9px;
+    white-space: nowrap;
+}
+
+.current-class-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #f8f8ff;
+    border: 1px solid #eeecff;
+    border-radius: 11px;
+    padding: 15px 17px;
+}
+
+.current-class-banner h2 {
+    font-size: 16px;
+    margin: 6px 0;
+}
+
+.current-class-banner p {
+    font-size: 10px;
+    color: #8e97ab;
+    margin: 0;
+}
+
+.teacher-status {
+    font-size: 10px;
+    color: #c18429;
+    background: #fff4e1;
+    padding: 8px 10px;
+    border-radius: 7px;
+    white-space: nowrap;
+}
+
+.teacher-status.verified {
+    color: #16845f;
+    background: #e5f8ef;
+}
+
+/* ==============================
+   20. SCANNER VISUAL
+================================= */
+
+.scanner-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 10px 20px;
+}
+
+.scanner-rings {
+    width: 90px;
+    height: 90px;
+    border: 1px solid #d7d3ff;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 0 0 10px #f7f6ff, 0 0 0 11px #e9e6ff;
+}
+
+.scan-symbol {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    background: linear-gradient(135deg, #7063ec, #5045c6);
+    color: #fff;
+    border-radius: 18px;
+    font-size: 34px;
+    box-shadow: 0 8px 20px #6658e83b;
+}
+
+.scanner-visual > b {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    margin-top: 25px;
+}
+
+.scanner-visual > small {
+    font-size: 10px;
+    color: #9aa3b4;
+    margin-top: 7px;
+}
+
+/* ==============================
+   21. INPUT BUTTONS
+================================= */
+
+.input-button {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.input-button input {
+    flex: 1;
+    min-width: 0;
+}
+
+.input-button .button {
+    white-space: nowrap;
+}
+
+.sample-ids {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.sample-ids button {
+    border: 1px solid #e7eaf2;
+    background: #fff;
+    color: #79839a;
+    border-radius: 5px;
+    padding: 6px 8px;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.sample-ids button:hover {
+    border-color: #b7b0ff;
+    color: #6556df;
+}
+
+/* ==============================
+   22. RESULT MESSAGES
+================================= */
+
+.result-box {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.result-box.success {
+    background: #eaf9f2;
+    border: 1px solid #d2f2e4;
+    color: #187c5b;
+}
+
+.result-box.error {
+    background: #fff2f0;
+    border: 1px solid #ffe0dc;
+    color: #b94b42;
+}
+
+.result-mark {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #ffffffaa;
+    font-weight: 800;
+}
+
+.result-box b {
+    font-size: 12px;
+}
+
+.result-box p {
+    font-size: 10px;
+    margin: 5px 0 0;
+    line-height: 1.6;
+}
+
+/* ==============================
+   23. SIMULATED CLOCK
+================================= */
+
+.clock-display {
+    background: linear-gradient(135deg, #6255dd, #5045bd);
+    color: #fff;
+    text-align: center;
+    border-radius: 12px;
+    padding: 22px 12px;
+}
+
+.clock-display .eyebrow {
+    color: #d4d0ff;
+    display: block;
+}
+
+.clock-display strong {
+    display: block;
+    font-size: 31px;
+    letter-spacing: -1px;
+    margin: 9px 0 4px;
+}
+
+.clock-display > span:last-child {
+    font-size: 10px;
+    color: #dfdcff;
+}
+
+.time-form {
+    display: grid;
+    gap: 10px;
+    margin-top: 19px;
+}
+
+.time-form label {
+    margin-bottom: -3px;
+}
+
+.rules-mini {
+    display: grid;
+    gap: 8px;
+    margin-top: 17px;
+}
+
+.rules-mini span {
+    font-size: 10px;
+    color: #78839a;
+    padding-left: 17px;
+    position: relative;
+}
+
+.rules-mini span:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #21a67a;
+    font-weight: 800;
+}
+
+/* ==============================
+   24. REPORTS
+================================= */
+
+.report-heading {
+    align-items: flex-start;
+}
+
+.filter-form {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-form select {
+    min-width: 180px;
+}
+
+.report-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 15px;
+    font-size: 10px;
+    color: #9aa3b4;
+}
+
+.text-link {
+    font-size: 11px;
+    color: var(--purple);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* ==============================
+   25. FOOTER
+================================= */
+
+footer {
+    padding: 25px 2px 8px;
+    color: #a2aaba;
+    font-size: 10px;
+}
+
+footer span {
+    margin-left: 7px;
+    color: #b7bdc9;
+}
+
+/* ==============================
+   26. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 205px;
+    }
+
+    .main {
+        margin-left: 205px;
+        padding: 24px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .welcome-art {
+        width: 200px;
+    }
+
+    .content-grid,
+    .simulator-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .rule-panel {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 12px;
+    }
+
+    .brand {
+        padding: 0 4px 12px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        overflow-x: auto;
+        gap: 5px;
+    }
+
+    .sidebar nav a {
+        padding: 10px;
+        white-space: nowrap;
+    }
+
+    .sidebar nav a span {
+        display: inline;
+    }
+
+    .sidebar-note {
+        display: none;
+    }
+
+    .main {
+        margin: 0;
+        padding: 18px 13px;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+
+    .status-pill {
+        font-size: 0;
+    }
+
+    .status-pill .dot {
+        margin: 0;
+    }
+
+    .welcome-card {
+        padding: 25px;
+        min-height: 220px;
+    }
+
+    .welcome-art {
+        display: none;
+    }
+
+    .welcome-card h2 {
+        font-size: 25px;
+    }
+
+    .stats-grid {
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 13px;
+    }
+
+    .stat-card strong {
+        font-size: 23px;
+    }
+
+    .content-grid {
+        gap: 12px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+
+    .quick-actions {
+        gap: 8px;
+    }
+
+    .quick-actions > a {
+        padding: 12px;
+    }
+
+    .form-grid {
+        gap: 11px;
+    }
+
+    .current-class-banner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .input-button {
+        flex-direction: column;
+    }
+
+    .input-button .button {
+        width: 100%;
+    }
+
+    .report-heading {
+        flex-direction: column;
+    }
+
+    .filter-form {
+        width: 100%;
+    }
+
+    .filter-form select {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .rule-panel {
+        gap: 15px;
+    }
+
+    .rules {
+        gap: 7px;
+    }
+}
+
+/* ==========================================
+   27. INTERACTIVE VIRTUAL RFID CARDS
+   AND MOUSE-OPERATED READER
+============================================= */
+
+.card-section {
+    margin-top: 21px;
+}
+
+.card-section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.card-section-title > span {
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 8px;
+    background: #f0efff;
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.card-section-title b {
+    display: block;
+    font-size: 12px;
+}
+
+.card-section-title small {
+    display: block;
+    font-size: 10px;
+    color: #929bad;
+    margin-top: 4px;
+}
+
+.virtual-card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Virtual RFID Cards */
+
+.virtual-rfid-card {
+    position: relative;
+    width: 225px;
+    min-height: 132px;
+    padding: 13px 15px;
+    border-radius: 13px;
+    overflow: hidden;
+    color: #fff;
+    cursor: grab;
+    user-select: none;
+    box-shadow: 0 9px 20px #24335b24;
+    transition:
+        transform .18s ease,
+        box-shadow .18s ease,
+        opacity .18s ease;
+    outline: none;
+}
+
+.virtual-rfid-card:before {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    border: 1px solid #ffffff2b;
+    border-radius: 50%;
+    right: -35px;
+    top: 25px;
+}
+
+.virtual-rfid-card:after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 1px solid #ffffff22;
+    border-radius: 50%;
+    right: -15px;
+    top: 45px;
+}
+
+.teacher-card {
+    background: linear-gradient(135deg, #5549bd, #8b7ef5);
+}
+
+.student-card {
+    background: linear-gradient(135deg, #176c8a, #35b6a4);
+}
+
+.virtual-rfid-card:hover,
+.virtual-rfid-card:focus-visible,
+.virtual-rfid-card.is-selected {
+    transform: translateY(-4px) rotate(-1deg);
+    box-shadow: 0 15px 27px #24335b30;
+    outline: 2px solid #a9a1ff;
+    outline-offset: 2px;
+}
+
+.virtual-rfid-card.is-dragging {
+    opacity: .5;
+    cursor: grabbing;
+    transform: scale(.96);
+}
+
+.virtual-card-top {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.virtual-logo {
+    display: grid;
+    place-items: center;
+    width: 25px;
+    height: 25px;
+    border: 1px solid #ffffff66;
+    border-radius: 7px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.card-kind {
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffffc9;
+}
+
+/* Card Chip */
+
+.virtual-chip {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 4px;
+    width: 28px;
+    height: 19px;
+    margin-top: 9px;
+    padding: 4px;
+    border: 1px solid #f4e3a7;
+    border-radius: 5px;
+    background: linear-gradient(135deg, #e9d69a, #b5a36e);
+}
+
+.virtual-chip i {
+    display: block;
+    width: 4px;
+    border-right: 1px solid #988858;
+}
+
+.virtual-rfid-card > b {
+    position: relative;
+    z-index: 1;
+    display: block;
+    font-size: 11px;
+    margin-top: 7px;
+    max-width: 175px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.virtual-rfid-card > small {
+    position: relative;
+    z-index: 1;
+    display: block;
+    font-size: 8px;
+    color: #ffffffce;
+    margin-top: 4px;
+}
+
+.card-contactless {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    font-size: 17px;
+    letter-spacing: -6px;
+    transform: rotate(90deg);
+    color: #ffffffad;
+    z-index: 1;
+}
+
+.no-cards {
+    font-size: 11px;
+    color: #9aa3b4;
+}
+
+/* ==========================================
+   28. VIRTUAL RFID READER
+============================================= */
+
+.reader-dropzone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 150px;
+    margin-top: 24px;
+    padding: 18px;
+    border: 2px dashed #d6d3f4;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #fafaff, #f6f9ff);
+    transition: border-color .18s, background .18s, transform .18s;
+    cursor: pointer;
+}
+
+.reader-dropzone.drop-hover,
+.reader-dropzone.reader-ready {
+    border-color: var(--purple);
+    background: #f0efff;
+    transform: scale(1.01);
+}
+
+.reader-dropzone.is-scanning {
+    border-color: var(--green);
+    background: #ecfbf5;
+}
+
+.reader-dropzone[data-state="error"] {
+    border-color: #e46b6b;
+    background: #fff4f4;
+}
+
+/* Reader Device */
+
+.reader-device {
+    width: 145px;
+    padding: 10px;
+    border: 1px solid #cfd5e5;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #343b53, #171d31);
+    box-shadow: 0 10px 18px #27304b30;
+    flex-shrink: 0;
+}
+
+.reader-screen {
+    display: grid;
+    grid-template-columns: 7px 1fr;
+    gap: 5px;
+    align-items: center;
+    padding: 8px;
+    background: #0d1522;
+    border-radius: 6px;
+    color: #9cf0c9;
+}
+
+.reader-screen > span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #2ce29c;
+    box-shadow: 0 0 7px #2ce29c;
+}
+
+.reader-screen b {
+    font-size: 7px;
+    letter-spacing: .6px;
+}
+
+.reader-screen small {
+    grid-column: 2;
+    font-size: 7px;
+    color: #9baec3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.reader-wave {
+    text-align: center;
+    color: #8f8af8;
+    font-size: 32px;
+    line-height: 1.35;
+}
+
+.reader-slot {
+    width: 75%;
+    height: 4px;
+    border-radius: 5px;
+    margin: 0 auto;
+    background: #090d17;
+    box-shadow: 0 1px 0 #65708a;
+}
+
+/* Reader Animation */
+
+.reader-dropzone.is-scanning .reader-device {
+    animation: reader-pulse .45s ease-in-out infinite alternate;
+}
+
+.reader-dropzone.is-scanning .reader-wave {
+    color: #3be8ae;
+}
+
+.reader-instructions {
+    display: grid;
+    gap: 7px;
+    max-width: 230px;
+}
+
+.reader-instructions b {
+    font-size: 10px;
+    letter-spacing: .8px;
+    color: #5551a8;
+}
+
+.reader-instructions span {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #8993a7;
+}
+
+.hidden-punch-form {
+    display: none !important;
+}
+
+/* Reader Pulse Animation */
+
+@keyframes reader-pulse {
+
+    from {
+        box-shadow: 0 10px 18px #27304b30;
+    }
+
+    to {
+        box-shadow:
+            0 0 0 7px #1da77920,
+            0 10px 25px #1da77940;
+    }
+
+}
+
+/* ==========================================
+   29. RFID SIMULATOR RESPONSIVE DESIGN
+============================================= */
+
+@media (max-width: 700px) {
+
+    .virtual-rfid-card {
+        width: min(100%, 225px);
+    }
+
+    .reader-dropzone {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .reader-instructions {
+        max-width: none;
+    }
+
+    .virtual-card-list {
+        gap: 10px;
+    }
+
+}
+
+/* ==============================
+   28. ROLE ACCESS AND LOGIN
+================================= */
+
+.sidebar-account {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 24px 4px 18px;
+    padding: 11px 9px;
+    background: #f8f9fd;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.account-avatar {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #eeecff;
+    color: var(--purple);
+    font-weight: 800;
+}
+
+.account-details {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+    flex: 1;
+}
+
+.account-details b {
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 11px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.account-details span {
+    color: var(--muted);
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+}
+
+.sidebar-account form {
+    margin: 0;
+}
+
+.logout-button {
+    display: grid;
+    place-items: center;
+    width: 29px;
+    height: 29px;
+    border: 0;
+    border-radius: 8px;
+    background: #fff;
+    color: #7d879a;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background: #fff0f0;
+    color: #c54848;
+}
+
+.stat-date {
+    font-size: 20px !important;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 28px 16px;
+    background: radial-gradient(circle at 15% 15%, #eeedff 0, transparent 34%),
+                radial-gradient(circle at 88% 85%, #e8f2ff 0, transparent 32%),
+                var(--bg);
+}
+
+.login-shell {
+    width: min(100%, 450px);
+}
+
+.login-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 0 0 23px;
+}
+
+.login-brand strong {
+    display: block;
+    color: var(--ink);
+    font-size: 17px;
+}
+
+.login-brand small {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.login-card {
+    padding: 34px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 18px 55px #25365b12;
+}
+
+.login-card h1 {
+    margin: 9px 0 7px;
+    color: var(--ink);
+    font-size: 27px;
+    letter-spacing: -.8px;
+}
+
+.login-intro {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.login-form {
+    display: grid;
+    gap: 9px;
+}
+
+.login-form label {
+    margin-top: 7px;
+    color: #536078;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.login-form input,
+.login-form select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #e1e6f0;
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12px;
+}
+
+.login-form input:focus,
+.login-form select:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px #6658e814;
+}
+
+.login-form button {
+    margin-top: 14px;
+    padding: 13px;
+}
+
+.login-help {
+    margin-top: 22px;
+    padding: 14px;
+    border: 1px solid #eeecff;
+    border-radius: 10px;
+    background: #f8f7ff;
+    color: #5c55a7;
+}
+
+.login-help b {
+    font-size: 11px;
+}
+
+.login-help p {
+    margin: 6px 0 0;
+    color: #7772a4;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.login-help code {
+    color: #554bc4;
+}
+
+.login-footer {
+    margin: 18px 0 0;
+    color: #9aa3b6;
+    font-size: 10px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .sidebar-account {
+        margin: 12px 4px 0;
+        max-width: 250px;
+    }
+
+    .sidebar-note {
+        display: none;
+    }
+
+    .login-card {
+        padding: 25px 21px;
+    }
+}
